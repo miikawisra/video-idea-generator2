@@ -109,5 +109,3 @@ uploads/myvideo.mp4_ideas.txt
 * Search across all videos
 * Generate complete video scripts
 * AI chatbot trained on your own video library
-
-MIT License
